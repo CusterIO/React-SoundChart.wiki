@@ -45,7 +45,7 @@ Production ready! The first 90% of the project went so smooth. The last 10% incl
 * Chose target platform and make it work before migrating to other platforms.
 * When using **React**, build you application from many small components rather than a few larger components.
 * Plan for unexpected time consuming issues when preparing for production.
-##### Fart Chart
+##### Sound Chart
 * Finish migrating the application to react-native.
 * Implement new features like unlocking new sounds according to decibel level.
 ##### Personal
