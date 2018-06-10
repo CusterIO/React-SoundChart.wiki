@@ -20,10 +20,9 @@ The project has been conducted as distance studies at half-time for 10 weeks. Th
 
 #### Implementation/Technology
 The programming language that has been used is JavaScript. The React framework/library [WIKI, REACT](https://en.wikipedia.org/wiki/React_(JavaScript_library)) has been used to build the front-end SPA [WIKI, SPA](https://en.wikipedia.org/wiki/Single-page_application). The Express framework [WIKI, EXPRESS](https://en.wikipedia.org/wiki/Express.js) and database MongoDB [WIKI, MONGODB](https://en.wikipedia.org/wiki/MongoDB) has been used to build the back-end. Ajax call [WIKI, AJAX](https://en.wikipedia.org/wiki/Ajax_(programming)) handles the communication of high score data between the SPA and the database server. The development of the product has been through Test Driven Development [WIKI, TDD](https://en.wikipedia.org/wiki/Test-driven_development). All functional features has been covered by either automatic testing or manual testing.
-* Validation of decibel measuring: [Decibel meter](https://github.com/1dv430/rh222ki-project/wiki/Decibel-meter)
 
-##### Fart Chart
-![Use Case: Fart Chart](https://github.com/CusterIO/React-SoundChart/blob/master/img/fartchart.PNG)
+##### Sound Chart
+![Use Case: Sound Chart](https://github.com/CusterIO/React-SoundChart/blob/master/img/fartchart.PNG)
 ##### Sound Options
 ![Use Case: Sound Options](https://github.com/CusterIO/React-SoundChart/blob/master/img/soundoptions.PNG)
 ##### Guest
